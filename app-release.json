@@ -1,11 +1,11 @@
 {
   "android": {
-    "release": 10,
-    "version": "1.0.10",
+    "release": 11,
+    "version": "1.0.11",
     "date": "4 Dec 2026",
     "notes": [
-      "Siftory Lifetime can now be bought for £4.99 through Google Play. As a tester you keep everything unlocked; to try the real purchase, turn on 'Tester: try the real purchase' in Settings.",
-      "New 'Restore purchase' option in Settings for when you change phone."
+      "Swipe left now opens all your Collections, A to Z, so you can put a photo in any of them, or make a new one there and then. It replaces Later.",
+      "New in Sift, 'Take another look': Kept and Favourites bring back photos you kept or favourited but haven't put in a Collection yet. Anything you marked Later is counted as Kept."
     ]
   },
   "ios": {
@@ -19,6 +19,18 @@
     ]
   },
   "history": [
+    {
+      "release": 11,
+      "version": "1.0.11",
+      "date": "4 December 2026",
+      "platforms": [
+        "Android"
+      ],
+      "notes": [
+        "Swipe left now opens all your Collections, A to Z, so you can put a photo in any of them, or make a new one there and then. It replaces Later.",
+        "New in Sift, 'Take another look': Kept and Favourites bring back photos you kept or favourited but haven't put in a Collection yet. Anything you marked Later is counted as Kept."
+      ]
+    },
     {
       "release": 10,
       "version": "1.0.10",
