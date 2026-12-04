@@ -3,7 +3,7 @@
   'use strict';
 
   var reduceMotion = window.matchMedia('(prefers-reduced-motion: reduce)');
-  var LABEL = { up: 'Keep', down: 'Trash', left: 'Later', right: 'Favourite' };
+  var LABEL = { up: 'Keep', down: 'Trash', left: 'Collection', right: 'Favourite' };
   var KEYS = { ArrowUp: 'up', ArrowDown: 'down', ArrowLeft: 'left', ArrowRight: 'right' };
   var COLLS = ['Family', 'For Ref', 'Fun', 'Random'];
 
