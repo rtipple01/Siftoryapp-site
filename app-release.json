@@ -1,12 +1,11 @@
 {
   "android": {
-    "release": 8,
-    "version": "1.0.8",
-    "date": "3 Dec 2026",
+    "release": 9,
+    "version": "1.0.9",
+    "date": "4 Dec 2026",
     "notes": [
-      "Works much better with big photo libraries: large Collections no longer crash, and the photo viewer shows every photo.",
-      "Photos in your Collections now count as sorted, so they don't come up again in New & Unsifted. Albums that fill by themselves, like Camera and WhatsApp, still do. Change it per Collection with 'Counts as sorted'.",
-      "Smoother and quicker on the Sift and Collections screens."
+      "Phone album moves now happen when you complete a Sift, with Android asking first. No more separate Apply step afterwards.",
+      "Small fix: the 'Counts as sorted' help text on a Collection's page is no longer cut off."
     ]
   },
   "ios": {
@@ -20,6 +19,18 @@
     ]
   },
   "history": [
+    {
+      "release": 9,
+      "version": "1.0.9",
+      "date": "4 December 2026",
+      "platforms": [
+        "Android"
+      ],
+      "notes": [
+        "Phone album moves now happen when you complete a Sift, with Android asking first. No more separate Apply step afterwards.",
+        "Small fix: the 'Counts as sorted' help text on a Collection's page is no longer cut off."
+      ]
+    },
     {
       "release": 8,
       "version": "1.0.8",
