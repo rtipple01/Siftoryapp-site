@@ -1,11 +1,11 @@
 {
   "android": {
-    "release": 11,
-    "version": "1.0.11",
+    "release": 12,
+    "version": "1.0.12",
     "date": "4 Dec 2026",
     "notes": [
-      "Swipe left now opens all your Collections, A to Z, so you can put a photo in any of them, or make a new one there and then. It replaces Later.",
-      "New in Sift, 'Take another look': Kept and Favourites bring back photos you kept or favourited but haven't put in a Collection yet. Anything you marked Later is counted as Kept."
+      "Choose what swiping left and right does in Quick Clean: Favourite, pick any Collection, or straight into one Collection (in Sift, under 'Left and right swipes').",
+      "Behind the scenes: small fixes can now reach you without a Play Store update."
     ]
   },
   "ios": {
@@ -19,6 +19,18 @@
     ]
   },
   "history": [
+    {
+      "release": 12,
+      "version": "1.0.12",
+      "date": "4 December 2026",
+      "platforms": [
+        "Android"
+      ],
+      "notes": [
+        "Choose what swiping left and right does in Quick Clean: Favourite, pick any Collection, or straight into one Collection (in Sift, under 'Left and right swipes').",
+        "Behind the scenes: small fixes can now reach you without a Play Store update."
+      ]
+    },
     {
       "release": 11,
       "version": "1.0.11",
