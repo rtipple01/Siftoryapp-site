@@ -1,11 +1,11 @@
 {
   "android": {
-    "release": 9,
-    "version": "1.0.9",
+    "release": 10,
+    "version": "1.0.10",
     "date": "4 Dec 2026",
     "notes": [
-      "Phone album moves now happen when you complete a Sift, with Android asking first. No more separate Apply step afterwards.",
-      "Small fix: the 'Counts as sorted' help text on a Collection's page is no longer cut off."
+      "Siftory Lifetime can now be bought for £4.99 through Google Play. As a tester you keep everything unlocked; to try the real purchase, turn on 'Tester: try the real purchase' in Settings.",
+      "New 'Restore purchase' option in Settings for when you change phone."
     ]
   },
   "ios": {
@@ -19,6 +19,18 @@
     ]
   },
   "history": [
+    {
+      "release": 10,
+      "version": "1.0.10",
+      "date": "4 December 2026",
+      "platforms": [
+        "Android"
+      ],
+      "notes": [
+        "Siftory Lifetime can now be bought for £4.99 through Google Play. As a tester you keep everything unlocked; to try the real purchase, turn on 'Tester: try the real purchase' in Settings.",
+        "New 'Restore purchase' option in Settings for when you change phone."
+      ]
+    },
     {
       "release": 9,
       "version": "1.0.9",
