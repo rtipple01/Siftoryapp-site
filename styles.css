@@ -188,7 +188,7 @@ html:not(.js) .js-only { display: none; }
 
 .hero-stage { position: relative; display: grid; place-items: center; padding: 3.25rem 2.75rem; justify-self: center; }
 .hero-stage .stamp { font-size: 13px; }
-.hero-stage .anim-toggle { top: auto; right: auto; bottom: -2.6rem; left: 50%; translate: -50% 0; }
+.hero-stage .anim-toggle { top: auto; right: auto; bottom: .75rem; left: 50%; translate: -50% 0; }
 .hero-stage .compass {
   position: absolute; top: 0; left: 50%; height: 100%; aspect-ratio: 1; width: auto; translate: -50% 0; border-radius: 50%;
   background: conic-gradient(from -45deg, var(--keep-bg) 0 25%, var(--fav-bg) 0 50%, var(--trash-bg) 0 75%, var(--later-bg) 0 100%);
@@ -752,7 +752,7 @@ button.m-tab.tab-btn:focus-visible { outline: 3px solid var(--deep); outline-off
 .how-grid .hero-stage { padding: 1.5rem 0 3.5rem; }
 @media (min-width: 960px) {
   .how-grid { grid-template-columns: minmax(0, .9fr) minmax(0, 1.1fr); align-items: center; gap: 3.5rem; }
-  .how-grid .hero-stage { padding: 0 0 3rem; }
+  .how-grid .hero-stage { padding: 0 0 4rem; }
 }
 .band .anim-toggle { background: rgba(255,255,255,.12); color: #fff; border-color: rgba(255,255,255,.35); }
 .how-grid .steps { grid-template-columns: 1fr !important; }
