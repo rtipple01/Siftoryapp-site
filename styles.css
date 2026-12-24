@@ -1354,3 +1354,32 @@ button.as-tab.v.l.tab-btn:active { transform: rotate(180deg) scale(.96); }
   .tst-pair:has(.tst-steps) { grid-template-rows: auto; }
   .tst-steps { grid-template-rows: repeat(3, 1fr); }
 }
+
+/* ===== Festive (December). Remove the "festive" class on <body> and the .xmas-banner div to switch off. ===== */
+.xmas-banner { display: none; }
+.festive .xmas-banner { display: block; background: linear-gradient(90deg, #0f3026, #174B3A 50%, #0f3026); text-align: center; position: relative; z-index: 60; }
+.xmas-banner a { display: inline-flex; flex-wrap: wrap; justify-content: center; align-items: center; gap: .35rem .6rem; padding: .6rem 1rem; color: #fff; text-decoration: none; font-size: .95rem; line-height: 1.3; }
+.xmas-banner strong { color: #F6CB6E; }
+.xmas-banner .xb-cta { background: #F6CB6E; color: #10231C; font-weight: 800; font-size: .85rem; border-radius: 999px; padding: .2rem .7rem; }
+.xmas-banner a:hover .xb-cta { background: #fff; }
+.festive .hero { position: relative; }
+.festive .hero::before { content: ""; position: absolute; left: 0; right: 0; top: 0; height: 34px; pointer-events: none; z-index: 2;
+  background:
+    radial-gradient(circle at 50% 70%, #F6CB6E 0 5px, rgba(246,203,110,.35) 6px 9px, transparent 10px) 0 0 / 96px 34px repeat-x,
+    radial-gradient(circle at 50% 70%, #E0334A 0 5px, rgba(224,51,74,.3) 6px 9px, transparent 10px) 24px 0 / 96px 34px repeat-x,
+    radial-gradient(circle at 50% 70%, #8FD3AE 0 5px, rgba(143,211,174,.3) 6px 9px, transparent 10px) 48px 0 / 96px 34px repeat-x,
+    radial-gradient(circle at 50% 70%, #7AC6F0 0 5px, rgba(122,198,240,.3) 6px 9px, transparent 10px) 72px 0 / 96px 34px repeat-x;
+  animation: xmas-twinkle 3s ease-in-out infinite alternate; }
+.festive .hero::after { content: ""; position: absolute; left: 0; right: 0; top: 17px; height: 2px; background: #2b3b2f; opacity: .35; z-index: 1; pointer-events: none; }
+@keyframes xmas-twinkle { from { opacity: .7; } to { opacity: 1; } }
+@media (prefers-reduced-motion: reduce) { .festive .hero::before { animation: none; } }
+.festive .hero > .wrap { padding-top: 1.25rem; }
+
+/* ===== Morning After video section ===== */
+.morning { background: var(--tint); }
+.morning-video { margin: 0; display: grid; justify-items: center; gap: .75rem; }
+.morning-video video { width: min(100%, 340px); aspect-ratio: 9 / 16; height: auto; border-radius: 28px; background: #10231C; box-shadow: var(--shadow), 0 0 0 8px #10231C; display: block; }
+.morning-video figcaption { color: var(--muted); font-size: .92rem; text-align: center; }
+.morning .hero-actions { margin-top: 1.75rem; }
+@media (max-width: 879px) { .morning-video video { width: min(80vw, 320px); } }
+.morning .kicker { background: var(--gold-soft); color: var(--fav); }
