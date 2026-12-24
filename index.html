@@ -49,7 +49,7 @@
 }
 </script>
 <script>document.documentElement.classList.add('js');</script>
-<link rel="stylesheet" href="styles.css?v=37">
+<link rel="stylesheet" href="styles.css?v=38">
 <script src="home.js?v=14" defer></script>
 </head>
 <body class="home festive"><!-- festive: remove the "festive" class (and the .xmas-banner div) in January -->
@@ -133,9 +133,15 @@
         </div>
       </div>
       <figure class="morning-video">
-        <video controls muted playsinline preload="metadata" poster="assets/video/morning-after-poster.jpg" width="540" height="960" aria-label="Short video: the morning after the office party, Jess finds over 200 photos on her phone and sorts them with Siftory.">
-          <source src="assets/video/morning-after-540.mp4" type="video/mp4">
-        </video>
+        <div class="vplayer">
+          <video id="morningVideo" playsinline preload="metadata" poster="assets/video/morning-after-poster.jpg" width="540" height="960" aria-label="Short video: the morning after the office party, Jess finds over 200 photos on her phone and sorts them with Siftory.">
+            <source src="assets/video/morning-after-540.mp4" type="video/mp4">
+          </video>
+          <button type="button" class="vplay" id="morningPlay" aria-label="Play the video, 20 seconds, with sound">
+            <span class="vplay-circle" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M8 5.5v13l11-6.5z"/></svg></span>
+            <span class="vplay-label">Watch the video <small>20s · sound on</small></span>
+          </button>
+        </div>
         <figcaption>The morning after: Jess sorts 247 party photos with Siftory.</figcaption>
       </figure>
     </div>
@@ -610,5 +616,11 @@
   </div>
 </footer>
 <!-- Cloudflare Web Analytics --><script defer src="https://static.cloudflareinsights.com/beacon.min.js" data-cf-beacon='{"token": "d59dade7070a4a569c4faf04e02e4722"}'></script><!-- End Cloudflare Web Analytics -->
+<script>
+(function(){var v=document.getElementById('morningVideo'),b=document.getElementById('morningPlay');if(!v||!b)return;
+function play(){v.muted=false;v.controls=true;b.hidden=true;var p=v.play();if(p&&p.catch)p.catch(function(){v.muted=true;v.play();});}
+b.addEventListener('click',play);
+v.addEventListener('ended',function(){v.controls=false;b.querySelector('.vplay-label').firstChild.nodeValue='Watch again ';b.hidden=false;});})();
+</script>
 </body>
 </html>

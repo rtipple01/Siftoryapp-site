@@ -1383,3 +1383,21 @@ button.as-tab.v.l.tab-btn:active { transform: rotate(180deg) scale(.96); }
 .morning .hero-actions { margin-top: 1.75rem; }
 @media (max-width: 879px) { .morning-video video { width: min(80vw, 320px); } }
 .morning .kicker { background: var(--gold-soft); color: var(--fav); }
+
+/* Morning After video: big, obvious play button */
+.vplayer { position: relative; width: min(100%, 340px); }
+.morning-video .vplayer video { width: 100%; }
+.vplay { position: absolute; inset: 0; border: 0; border-radius: 28px; cursor: pointer; display: flex; flex-direction: column; align-items: center; justify-content: center; gap: 1rem;
+  background: linear-gradient(180deg, rgba(16,35,28,0) 35%, rgba(16,35,28,.55) 100%); color: #fff; font: inherit; }
+.vplay[hidden] { display: none; }
+.vplay-circle { width: 96px; height: 96px; border-radius: 50%; background: #F6CB6E; display: grid; place-items: center;
+  box-shadow: 0 10px 30px rgba(0,0,0,.35), 0 0 0 10px rgba(246,203,110,.30); transition: transform .2s ease; animation: vpulse 2s ease-in-out infinite; }
+.vplay-circle svg { width: 44px; height: 44px; fill: #10231C; margin-left: 6px; }
+.vplay-label { position: absolute; bottom: 1.4rem; left: 50%; transform: translateX(-50%); white-space: nowrap; background: rgba(16,35,28,.85);
+  padding: .6rem 1.1rem; border-radius: 999px; font-weight: 700; font-size: 1rem; }
+.vplay-label small { font-weight: 500; opacity: .8; margin-left: .35rem; }
+.vplay:hover .vplay-circle, .vplay:focus-visible .vplay-circle { transform: scale(1.08); }
+.vplay:focus-visible { outline: 3px solid #F6CB6E; outline-offset: 4px; }
+@keyframes vpulse { 0%,100% { box-shadow: 0 10px 30px rgba(0,0,0,.35), 0 0 0 10px rgba(246,203,110,.30); } 50% { box-shadow: 0 10px 30px rgba(0,0,0,.35), 0 0 0 18px rgba(246,203,110,.12); } }
+@media (prefers-reduced-motion: reduce) { .vplay-circle { animation: none; } }
+@media (max-width: 879px) { .vplayer { width: min(80vw, 320px); } }
